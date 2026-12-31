@@ -26,7 +26,8 @@ app.add_middleware(
         "careerlensv1.vercel.app"
     ]
 )
-app.mount('/static', StaticFiles(directory=ROOT/'static'))
+if os.getenv("SERVE_FRONTEND", "true").lower() == "true":
+    app.mount('/static', StaticFiles(directory=ROOT/'static'))
 CAP = 5 * 1024 * 1024
 
 def blank():
@@ -136,9 +137,24 @@ def active(p):
 def snapshot(p):
     return dict(profile=p, ranks=assess(p) if active(p) else [], catalog=catalog(), storage=store.label)
 
-@app.get('/')
-def home():
-    return FileResponse(ROOT/'static/index.html')
+@app.get("/")
+def root():
+    if os.getenv("SERVE_FRONTEND", "true").lower() == "true":
+        return FileResponse(ROOT / "static/index.html")
+
+    return {
+        "service": "CareerLens API",
+        "version": "1.0.0",
+        "status": "running"
+    }
+
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy",
+        "service": "CareerLens API"
+    }
+
 
 @app.get('/api/state')
 def state():

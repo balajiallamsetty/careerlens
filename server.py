@@ -87,15 +87,15 @@ def error(msg, code):
 async def guard(req: Request, call_next):
     origin = req.headers.get("origin")
 
-allowed_origins = {
-    "https://careerlensv1.vercel.app",
-    "https://careerlens-3g8s.onrender.com",
-    "http://localhost:8501",
-    "http://127.0.0.1:8501"
-}
+    allowed_origins = {
+        "https://careerlensv1.vercel.app",
+        "https://careerlens-3g8s.onrender.com",
+        "http://localhost:8501",
+        "http://127.0.0.1:8501"
+    }
 
-if origin and origin not in allowed_origins:
-    return error("Request origin is not authorized.", 403)
+    if origin and origin not in allowed_origins:
+        return error("Request origin is not authorized.", 403)
     if req.method == 'POST':
         length = req.headers.get('content-length','')
         if not length.isdigit() or len(length)>10 or int(length) > (CAP+65536 if req.url.path=='/api/import' else 256000):

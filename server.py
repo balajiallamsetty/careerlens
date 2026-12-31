@@ -17,7 +17,15 @@ from assessment_pdf import build_pdf
 ROOT = Path(__file__).resolve().parent
 load_dotenv(ROOT / '.env')
 app = FastAPI(openapi_url=None)
-app.add_middleware(TrustedHostMiddleware, allowed_hosts=['localhost','127.0.0.1'])
+app.add_middleware(
+    TrustedHostMiddleware,
+    allowed_hosts=[
+        "localhost",
+        "127.0.0.1",
+        "careerlens-3g8s.onrender.com",
+        "careerlensv1.vercel.app"
+    ]
+)
 app.mount('/static', StaticFiles(directory=ROOT/'static'))
 CAP = 5 * 1024 * 1024
 
@@ -77,9 +85,17 @@ def error(msg, code):
 
 @app.middleware('http')
 async def guard(req: Request, call_next):
-    origin = req.headers.get('origin')
-    if origin and origin != 'http://' + req.headers.get('host',''):
-        return error('Open CareerLens directly on this computer.',403)
+    origin = req.headers.get("origin")
+
+allowed_origins = {
+    "https://careerlensv1.vercel.app",
+    "https://careerlens-3g8s.onrender.com",
+    "http://localhost:8501",
+    "http://127.0.0.1:8501"
+}
+
+if origin and origin not in allowed_origins:
+    return error("Request origin is not authorized.", 403)
     if req.method == 'POST':
         length = req.headers.get('content-length','')
         if not length.isdigit() or len(length)>10 or int(length) > (CAP+65536 if req.url.path=='/api/import' else 256000):

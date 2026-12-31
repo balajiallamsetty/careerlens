@@ -83,6 +83,15 @@ store = Store(os.getenv('MONGODB_URI','').strip())
 def error(msg, code):
     return JSONResponse({'error':msg},status_code=code)
 
+@app.middleware("http")
+async def debug_host_header(request, call_next):
+    print(
+        "HOST_DEBUG:",
+        repr(request.headers.get("host")),
+        flush=True
+    )
+    return await call_next(request)
+
 @app.middleware('http')
 async def guard(req: Request, call_next):
     origin = req.headers.get("origin")

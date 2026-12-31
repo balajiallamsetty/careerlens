@@ -23,7 +23,7 @@ app.add_middleware(
         "localhost",
         "127.0.0.1",
         "careerlens-3g8s.onrender.com",
-        "careerlensv1.vercel.app"
+        "https://careerlens-sable.vercel.app/"
     ]
 )
 if os.getenv("SERVE_FRONTEND", "true").lower() == "true":

@@ -1,0 +1,61 @@
+name|stage|hours|requires|aliases|url|project|kind
+Programming|1|4||Coding|https://cs50.harvard.edu/x/|Build a unit converter and verify five conversions.|technical
+Git|1|3||Git SCM|https://git-scm.com/book/en/v2|Merge two local branches and explain the final diff.|technical
+Data structures|2|6|Programming|DSA|https://docs.python.org/3/tutorial/datastructures.html|Implement a queue and test FIFO behaviour.|technical
+Unit testing|2|4|Programming|Unit tests;pytest|https://docs.pytest.org/en/stable/|Write tests for empty, valid and invalid inputs.|technical
+Algorithms|2|8|Data structures||https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/|Compare two search strategies by counting comparisons.|technical
+Problem solving|1|2||Problem-solving|https://cs50.harvard.edu/x/|Break a scheduling problem into steps and check two edge cases.|soft
+CI|3|4|Git;Unit testing|Continuous integration;GitHub Actions|https://docs.github.com/en/actions|Design a test workflow and show how a failure stops it.|technical
+Java|1|8||Core Java|https://dev.java/learn/|Create a grade calculator with input validation.|technical
+HTML|1|3||HTML5|https://developer.mozilla.org/en-US/docs/Web/HTML|Build a semantic portfolio with labelled sections.|technical
+CSS|1|4|HTML|CSS3|https://developer.mozilla.org/en-US/docs/Web/CSS|Make a grid fit mobile and desktop without overflow.|technical
+JavaScript|1|7||JS;ECMAScript|https://developer.mozilla.org/en-US/docs/Web/JavaScript|Filter an array of records by user input and test partial matches.|technical
+React|2|7|HTML;JavaScript|React.js;ReactJS|https://react.dev/learn|Create a searchable list that preserves selection while filtering.|technical
+Accessibility|2|3|HTML|a11y;Web accessibility|https://www.w3.org/WAI/tutorials/|Verify a form can be submitted by keyboard alone.|technical
+TypeScript|2|5|JavaScript|TS|https://www.typescriptlang.org/docs/|Define typed events and reject a malformed payload.|technical
+React Native|3|8|React|ReactNative|https://reactnative.dev/docs/getting-started|Prototype a two-screen app with a working back action.|technical
+Python|1|4||Python3;Python 3|https://cs50.harvard.edu/python/|Count CSV records and verify zero for empty input.|technical
+SQL|1|5||Structured Query Language|https://sqlbolt.com/|Group purchases by customer and reconcile the total.|technical
+HTTP|1|3||Hypertext Transfer Protocol|https://developer.mozilla.org/en-US/docs/Web/HTTP|Explain the request and response for three browser actions.|technical
+REST APIs|2|4|HTTP|REST;RESTful APIs;REST API|https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design|Design a book API with validation errors and pagination.|technical
+Containers|2|6|Linux|Docker;Containerization|https://docs.docker.com/get-started/|Package a static page and check local access.|technical
+Node.js|2|5|JavaScript|NodeJS;Node JS|https://nodejs.org/en/learn|Serve a local JSON response and handle an unknown route.|technical
+MongoDB|2|5||Mongo DB|https://www.mongodb.com/docs/manual/|Design a document schema for a catalogue and explain an index.|technical
+Statistics|1|6||Statistical analysis|https://www.khanacademy.org/math/statistics-probability|Compare mean and median on data with a large outlier.|technical
+Data visualization|2|4|Statistics|Data visualisation;Data viz|https://www.data-to-viz.com/|Plot a trend and label units, dates and uncertainty.|technical
+Spreadsheets|1|3||Excel;MS Excel;Microsoft Excel;Google Sheets|https://support.google.com/docs/topic/9054603|Create a pivot summary and verify source totals.|technical
+Communication|1|2||Communication skills|https://developers.google.com/tech-writing|Summarize an analysis in 100 words and seek peer feedback.|soft
+Data cleaning|1|4||Data wrangling|https://openrefine.org/docs|Reconcile duplicate categories and document row counts.|technical
+Power BI|2|5|Data visualization|PowerBI|https://learn.microsoft.com/en-us/power-bi/|Create a sales chart filtered by region and verify its total.|technical
+NumPy|2|4|Python|Numpy arrays|https://numpy.org/learn/|Normalize a matrix and check column means.|technical
+Pandas|2|5|NumPy|Python pandas|https://pandas.pydata.org/docs/getting_started/|Join two CSV files and report unmatched records.|technical
+Machine Learning|2|12|Pandas;Statistics|ML;Machine-learning|https://developers.google.com/machine-learning/crash-course|Fit a simple classifier and compare with a majority baseline.|technical
+Presentation|1|3||Public speaking;Presentation skills|https://ocw.mit.edu/courses/15-280-communication-for-managers-fall-2016/|Deliver a three-minute briefing with a clear decision.|soft
+Experiment design|2|5|Statistics|Experimental design;A/B testing|https://www.itl.nist.gov/div898/handbook/pri/pri.htm|Specify a hypothesis, control group and primary outcome.|technical
+Model evaluation|3|5|Machine Learning|Model validation|https://scikit-learn.org/stable/modules/model_evaluation.html|Compare precision and recall at two thresholds on validation data.|technical
+MLOps|3|8|Model evaluation;Git|ML operations|https://mlflow.org/docs/latest/|Track two experiments and reproduce the better run.|technical
+Linear algebra|1|7||Matrix algebra|https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/|Multiply two small matrices and verify dimensions.|technical
+Deep Learning|3|12|Machine Learning;Linear algebra|DL;Deep neural networks|https://d2l.ai/|Train a small neural network and inspect validation loss.|technical
+PyTorch|2|6|NumPy|Torch|https://pytorch.org/tutorials/|Compute gradients for a small tensor and verify manually.|technical
+NLP|3|8|Machine Learning|Natural language processing|https://huggingface.co/learn/nlp-course/|Compare tokenization on five sentences with punctuation.|technical
+Computer vision|3|8|Machine Learning|Image recognition|https://docs.opencv.org/4.x/|Count connected components in a synthetic image.|technical
+Networking|1|5||Computer networks;TCP/IP|https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work|Sketch a request path and identify DNS and transport roles.|technical
+Log analysis|2|5|Linux|Log monitoring|https://www.freedesktop.org/software/systemd/man/latest/journalctl.html|Summarize warning counts in a fictional system log.|technical
+Security fundamentals|1|4||Cybersecurity fundamentals|https://www.nist.gov/cyberframework|Match five defensive controls to risks in a fictional office.|technical
+Linux|1|6||Ubuntu;GNU/Linux|https://linuxcommand.org/lc3_learning_the_shell.php|Organize sample text files and verify permissions.|technical
+Incident response|3|5|Log analysis;Security fundamentals|Incident handling|https://www.nist.gov/cyberframework|Write a response checklist for a fictional data exposure.|technical
+Risk assessment|2|4|Security fundamentals|Risk analysis|https://www.nist.gov/cyberframework|Prioritize five imaginary risks by impact and likelihood.|technical
+Cloud computing|2|5|Networking|Cloud fundamentals|https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-cloud-concepts/|Diagram a web workload and assign operational responsibilities.|technical
+Monitoring|2|4|Linux|Observability;Prometheus|https://prometheus.io/docs/introduction/overview/|Design a latency dashboard with a justified alert threshold.|technical
+Scripting|2|4|Linux|Shell scripting;Bash|https://www.gnu.org/software/bash/manual/|Write a script counting non-empty lines and test a blank file.|technical
+Kubernetes|3|8|Containers|K8s|https://kubernetes.io/docs/tutorials/|Describe a local deployment with readiness checks and rollback.|technical
+C++|2|8|Programming|CPP|https://www.learncpp.com/|Create a small inventory class with bounds checks.|technical
+C#|2|8|Programming|C Sharp|https://learn.microsoft.com/en-us/dotnet/csharp/|Validate three typed records and print errors.|technical
+.NET|2|6|C#|Dotnet|https://learn.microsoft.com/en-us/dotnet/|Build a console app and confirm it handles missing arguments.|technical
+Tableau|2|6|Data visualization|Tableau Desktop|https://help.tableau.com/current/pro/desktop/en-us/default.htm|Create a filtered trend chart and verify totals.|technical
+TensorFlow|2|6|NumPy|Tensor Flow|https://www.tensorflow.org/tutorials|Train a simple regression and inspect the loss curve.|technical
+AWS|2|6|Cloud computing|Amazon Web Services|https://docs.aws.amazon.com/|Diagram static site delivery and list potential cost drivers.|technical
+Azure|2|6|Cloud computing|Microsoft Azure|https://learn.microsoft.com/en-us/azure/|Match storage and compute services to a sample workload.|technical
+Teamwork|1|2||Team collaboration|https://www.atlassian.com/team-playbook|Hold a retrospective and agree on two follow-up actions.|soft
+Figma|1|4||Figma Design|https://help.figma.com/|Wireframe a mobile form and test keyboard reading order.|technical
+PostgreSQL|2|5|SQL|Postgres|https://www.postgresql.org/docs/current/tutorial.html|Write a two-table join and verify row counts.|technical

@@ -1,0 +1,85 @@
+{
+  "model": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "threshold": 0.65,
+  "fixtures": "10 synthetic skill lists, 30 mentions, one intended role per list. No human validation or held-out claims.",
+  "M0": {
+    "link_precision": 1.0,
+    "link_recall": 0.6333333333333333,
+    "link_f1": 0.7755102040816326,
+    "P@5": 0.18,
+    "R@5": 0.9,
+    "NDCG@5": 0.8630929753571458,
+    "gap_coverage": 1.0,
+    "edge_consistency": 0.5961538461538461
+  },
+  "M1": {
+    "link_precision": 1.0,
+    "link_recall": 0.8666666666666667,
+    "link_f1": 0.9285714285714286,
+    "P@5": 0.18,
+    "R@5": 0.9,
+    "NDCG@5": 0.9,
+    "gap_coverage": 1.0,
+    "edge_consistency": 0.6341463414634146
+  },
+  "M2": {
+    "link_precision": 1.0,
+    "link_recall": 0.9666666666666667,
+    "link_f1": 0.9830508474576272,
+    "P@5": 0.2,
+    "R@5": 1.0,
+    "NDCG@5": 1.0,
+    "gap_coverage": 1.0,
+    "edge_consistency": 0.65
+  },
+  "M3": {
+    "link_precision": 1.0,
+    "link_recall": 0.9666666666666667,
+    "link_f1": 0.9830508474576272,
+    "P@5": 0.2,
+    "R@5": 1.0,
+    "NDCG@5": 1.0,
+    "gap_coverage": 1.0,
+    "edge_consistency": 0.65
+  },
+  "M4": {
+    "link_precision": 1.0,
+    "link_recall": 1.0,
+    "link_f1": 1.0,
+    "P@5": 0.2,
+    "R@5": 1.0,
+    "NDCG@5": 1.0,
+    "gap_coverage": 1.0,
+    "edge_consistency": 1.0
+  },
+  "M4-no-semantic": {
+    "link_precision": 1.0,
+    "link_recall": 0.8666666666666667,
+    "link_f1": 0.9285714285714286,
+    "P@5": 0.2,
+    "R@5": 1.0,
+    "NDCG@5": 1.0,
+    "gap_coverage": 1.0,
+    "edge_consistency": 1.0
+  },
+  "M4-flat": {
+    "link_precision": 1.0,
+    "link_recall": 1.0,
+    "link_f1": 1.0,
+    "P@5": 0.2,
+    "R@5": 1.0,
+    "NDCG@5": 1.0,
+    "gap_coverage": 1.0,
+    "edge_consistency": 0.6410256410256411
+  },
+  "M4-equal": {
+    "link_precision": 1.0,
+    "link_recall": 1.0,
+    "link_f1": 1.0,
+    "P@5": 0.2,
+    "R@5": 1.0,
+    "NDCG@5": 1.0,
+    "gap_coverage": 1.0,
+    "edge_consistency": 1.0
+  }
+}
